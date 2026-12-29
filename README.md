@@ -31,4 +31,4 @@ Push to GitHub, then import the repository in Vercel (preset: Other, no build co
 ## Note
 All company names, figures and awards are fictional sample content for a portfolio template.
 
-Designed by **Amr Al-Mukardi** · amralmukardi@gmail.com · WhatsApp +967 737168038
+Designed by **AMR AL-MUKARDI** · amralmukardi@gmail.com · WhatsApp +967 737168038
